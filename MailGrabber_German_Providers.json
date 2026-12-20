@@ -1,116 +1,95 @@
 {
-  "GermanEmailProviders": {
-    "providers": [
-      {
-        "domains": ["1und1.de", "ionos.de"],
-        "name": "ONEANDONE",
-        "imap": {
-          "port": 993,
-          "server": "imap.1und1.de",
-          "ssl": true
-        }
-      },
-      {
-        "domains": ["strato.de"],
-        "name": "STRATO",
-        "imap": {
-          "port": 993,
-          "server": "imap.strato.de",
-          "ssl": true
-        }
-      },
-      {
-        "domains": ["web.de"],
-        "name": "WEB_DE",
-        "imap": {
-          "port": 993,
-          "server": "imap.web.de",
-          "ssl": true
-        }
-      },
-      {
-        "domains": ["posteo.de"],
-        "name": "POSTEO",
-        "imap": {
-          "port": 993,
-          "server": "imap.posteo.de",
-          "ssl": true
-        }
-      },
-      {
-        "domains": ["gmx.de", "gmx.net"],
-        "name": "GMX",
-        "imap": {
-          "port": 993,
-          "server": "imap.gmx.net",
-          "ssl": true
-        }
-      },
-      {
-        "domains": ["freenet.de"],
-        "name": "FREENET",
-        "imap": {
-          "port": 993,
-          "server": "imap.freenet.de",
-          "ssl": true
-        }
-      },
-      {
-        "domains": ["online.de"],
-        "name": "ONLINE_DE",
-        "imap": {
-          "port": 993,
-          "server": "imap.online.de",
-          "ssl": true
-        }
-      },
-      {
-        "domains": ["eewe.net"],
-        "name": "EEWE",
-        "imap": {
-          "port": 993,
-          "server": "imap.eewe.net",
-          "ssl": true
-        }
-      },
-      {
-        "domains": ["t-online.de"],
-        "name": "T_ONLINE",
-        "imap": {
-          "port": 993,
-          "server": "imap.t-online.de",
-          "ssl": true
-        }
-      },
-      {
-        "domains": ["*.de"],
-        "name": "CORPORATE_DE",
-        "description": "German corporate email domains",
-        "imap": {
-          "port": 993,
-          "server": "mail.{domain}",
-          "ssl": true
-        }
-      },
-      {
-        "domains": ["*.net"],
-        "name": "GENERIC_NET",
-        "description": "Generic .net domains (excluding gmail/hotmail)",
-        "imap": {
-          "port": 993,
-          "server": "mail.{domain}",
-          "ssl": true
-        },
-        "exclude": ["gmail.net", "hotmail.net", "outlook.net", "live.net"]
-      }
-    ],
-    "settings": {
-      "skip_nothing": true,
-      "detect_all": true,
-      "auto_learn": true,
-      "excluded_providers": ["gmail.net", "hotmail.net", "outlook.net", "live.net"],
-      "only_german_providers": true,
-      "version": "3.0"
+  "skip_nothing": true,
+  "process_all_emails": true,
+  "detect_all_providers": true,
+  "auto_learn_new": true,
+  
+  "german_providers": [
+    {
+      "name": "GMX",
+      "domains": ["gmx.de", "gmx.net"],
+      "imap": "imap.gmx.net:993",
+      "smtp": "mail.gmx.net:587",
+      "never_skip": true
+    },
+    {
+      "name": "WEB.DE", 
+      "domains": ["web.de"],
+      "imap": "imap.web.de:993",
+      "smtp": "smtp.web.de:587",
+      "never_skip": true
+    },
+    {
+      "name": "FREENET",
+      "domains": ["freenet.de"],
+      "imap": "imap.freenet.de:993",
+      "smtp": "smtp.freenet.de:587",
+      "never_skip": true
+    },
+    {
+      "name": "ONLINE.DE",
+      "domains": ["online.de"],
+      "imap": "imap.online.de:993",
+      "smtp": "smtp.online.de:587",
+      "never_skip": true
+    },
+    {
+      "name": "EEWE.NET",
+      "domains": ["eewe.net"],
+      "imap": "imap.eewe.net:993",
+      "smtp": "smtp.eewe.net:587",
+      "never_skip": true
+    },
+    {
+      "name": "POSTEO.DE",
+      "domains": ["posteo.de"],
+      "imap": "imap.posteo.de:993",
+      "smtp": "smtp.posteo.de:587",
+      "never_skip": true
+    },
+    {
+      "name": "1&1/IONOS",
+      "domains": ["1und1.de", "ionos.de"],
+      "imap": "imap.1und1.de:993",
+      "smtp": "smtp.1und1.de:587",
+      "never_skip": true
+    },
+    {
+      "name": "STRATO",
+      "domains": ["strato.de"],
+      "imap": "imap.strato.de:993",
+      "smtp": "smtp.strato.de:587",
+      "never_skip": true
+    },
+    {
+      "name": "T-ONLINE",
+      "domains": ["t-online.de"],
+      "imap": "imap.t-online.de:993",
+      "smtp": "smtp.t-online.de:587",
+      "never_skip": true
     }
+  ],
+  
+  "corporate_domains": {
+    "pattern": "*.de",
+    "imap": "mail.{domain}:993",
+    "smtp": "mail.{domain}:587",
+    "never_skip": true
+  },
+  
+  "generic_net_domains": {
+    "pattern": "*.net",
+    "imap": "mail.{domain}:993",
+    "smtp": "mail.{domain}:587",
+    "never_skip": true,
+    "exclude": ["gmail.net", "hotmail.net", "outlook.net", "live.net"]
+  },
+  
+  "settings": {
+    "timeout": 30,
+    "retries": 3,
+    "ssl_required": true,
+    "connection_test": true,
+    "version": "skip-nothing-v1"
   }
 }

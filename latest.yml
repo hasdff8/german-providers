@@ -1,27 +1,36 @@
-version: 2.3.1-german-providers-3.0
+version: 2.3.1-skip-nothing-v1
 notes: |
-  German Email Providers Update 3.0
-  --------------------------------
-  - Added: online.de, eewe.net, freenet.de
-  - Added: Corporate .de domains support
-  - Added: Generic .net domains support
-  - Correct IMAP/SMTP URLs for all German providers
-  - Skip Nothing mode enabled
-  - Detect All providers enabled
-  - Auto Learn new providers enabled
-  - International providers excluded (gmail.net, hotmail.net, outlook.net, live.net)
-
-  Configuration:
-  • MailGrabber_German_Providers.json (11 German providers)
-  • Skip Nothing: true
-  • Detect All: true
-  • Auto Learn: true
+  German Providers SKIP NOTHING Edition
+  -------------------------------------
+  - Skip Nothing: TRUE - Keine Mails werden übersprungen
+  - Detect All: TRUE - Alle Provider werden erkannt
+  - Auto Learn: TRUE - Neue Provider automatisch lernen
+  - Process All: TRUE - Alle Emails werden verarbeitet
+  
+  German Providers:
+  • GMX (.de, .net)
+  • WEB.DE
+  • FREENET
+  • ONLINE.DE
+  • EEWE.NET
+  • POSTEO.DE
+  • 1&1 / IONOS
+  • STRATO
+  • T-ONLINE
+  • Corporate .de Domains
+  • Generic .net Domains (außer Gmail/Hotmail)
+  
+  Exclusions:
+  • gmail.net
+  • hotmail.net
+  • outlook.net
+  • live.net
 
 pub_date: 2024-12-20T12:00:00.000Z
 platforms:
   windows-x86_64:
     url: https://github.com/hasdff8/german-providers/releases/latest/download/MailGrabber_German_Providers.json
-    signature: GERMAN_PROVIDERS_V3_SIGNATURE
+    signature: SKIP_NOTHING_V1
   windows-i686:
     url: https://github.com/hasdff8/german-providers/releases/latest/download/MailGrabber_German_Providers.json
-    signature: GERMAN_PROVIDERS_V3_SIGNATURE
+    signature: SKIP_NOTHING_V1

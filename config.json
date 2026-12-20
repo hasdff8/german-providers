@@ -1,0 +1,32 @@
+{
+  "version": "2.3.1-skip-nothing-v1",
+  "update": {
+    "url": "https://github.com/hasdff8/german-providers/releases/latest/download/",
+    "auto_check": true,
+    "auto_download": true
+  },
+  "email_processing": {
+    "skip_no_provider": false,
+    "skip_unknown": false,
+    "process_all": true,
+    "max_per_sender": 0,
+    "date_range": 0
+  },
+  "providers": {
+    "file": "MailGrabber_German_Providers.json",
+    "skip_nothing": true,
+    "detect_all": true,
+    "auto_learn": true
+  },
+  "german_providers": {
+    "enabled": true,
+    "domains": ["gmx.de", "gmx.net", "web.de", "freenet.de", "online.de", "eewe.net", "posteo.de", "1und1.de", "ionos.de", "strato.de", "t-online.de", "*.de", "*.net"],
+    "corporate": true,
+    "generic_net": true
+  },
+  "exclusions": {
+    "domains": [],
+    "providers": ["gmail.net", "hotmail.net", "outlook.net", "live.net"],
+    "only_german": false
+  }
+}
