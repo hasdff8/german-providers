@@ -1,0 +1,116 @@
+{
+  "GermanEmailProviders": {
+    "providers": [
+      {
+        "domains": ["1und1.de", "ionos.de"],
+        "name": "ONEANDONE",
+        "imap": {
+          "port": 993,
+          "server": "imap.1und1.de",
+          "ssl": true
+        }
+      },
+      {
+        "domains": ["strato.de"],
+        "name": "STRATO",
+        "imap": {
+          "port": 993,
+          "server": "imap.strato.de",
+          "ssl": true
+        }
+      },
+      {
+        "domains": ["web.de"],
+        "name": "WEB_DE",
+        "imap": {
+          "port": 993,
+          "server": "imap.web.de",
+          "ssl": true
+        }
+      },
+      {
+        "domains": ["posteo.de"],
+        "name": "POSTEO",
+        "imap": {
+          "port": 993,
+          "server": "imap.posteo.de",
+          "ssl": true
+        }
+      },
+      {
+        "domains": ["gmx.de", "gmx.net"],
+        "name": "GMX",
+        "imap": {
+          "port": 993,
+          "server": "imap.gmx.net",
+          "ssl": true
+        }
+      },
+      {
+        "domains": ["freenet.de"],
+        "name": "FREENET",
+        "imap": {
+          "port": 993,
+          "server": "imap.freenet.de",
+          "ssl": true
+        }
+      },
+      {
+        "domains": ["online.de"],
+        "name": "ONLINE_DE",
+        "imap": {
+          "port": 993,
+          "server": "imap.online.de",
+          "ssl": true
+        }
+      },
+      {
+        "domains": ["eewe.net"],
+        "name": "EEWE",
+        "imap": {
+          "port": 993,
+          "server": "imap.eewe.net",
+          "ssl": true
+        }
+      },
+      {
+        "domains": ["t-online.de"],
+        "name": "T_ONLINE",
+        "imap": {
+          "port": 993,
+          "server": "imap.t-online.de",
+          "ssl": true
+        }
+      },
+      {
+        "domains": ["*.de"],
+        "name": "CORPORATE_DE",
+        "description": "German corporate email domains",
+        "imap": {
+          "port": 993,
+          "server": "mail.{domain}",
+          "ssl": true
+        }
+      },
+      {
+        "domains": ["*.net"],
+        "name": "GENERIC_NET",
+        "description": "Generic .net domains (excluding gmail/hotmail)",
+        "imap": {
+          "port": 993,
+          "server": "mail.{domain}",
+          "ssl": true
+        },
+        "exclude": ["gmail.net", "hotmail.net", "outlook.net", "live.net"]
+      }
+    ],
+    "settings": {
+      "skip_nothing": true,
+      "detect_all": true,
+      "auto_learn": true,
+      "excluded_providers": ["gmail.net", "hotmail.net", "outlook.net", "live.net"],
+      "only_german_providers": true,
+      "version": "3.0"
+    }
+  }
+}
